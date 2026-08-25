@@ -1,4 +1,4 @@
-# wazo-revin-api
+# Fast Api Starter
 
 A project created with FastAPI CLI.
 

@@ -7,7 +7,7 @@ def custom_openapi(app):
         return app.openapi_schema
 
     schema = get_openapi(
-        title="Wazo Revin API",
+        title="Fast API Starter",
         version="1.0.0",
         routes=app.routes,
     )
